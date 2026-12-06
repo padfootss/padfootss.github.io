@@ -11,7 +11,7 @@ The most interesting thing about smells is their connection with our memory. Our
 I think smells are special because they do not only remind us of the past, but also bring back our feelings. For example, when we smell something from our childhood, we may remember not only that time but also how we felt. Pictures remind us of what we saw, but smells can remind us of what we felt.
 
 **References:**
-- [Britannica – Olfaction](https://www.britannica.com/science/olfaction)
-- [The role of smell in memory](https://pmc.ncbi.nlm.nih.gov/articles/PMC5039451/)
+- https://www.news-medical.net/health/How-are-Smell-and-Memory-Connected.aspx
+- https://news.harvard.edu/gazette/story/2020/02/how-scent-emotion-and-memory-are-intertwined-and-exploited/
 
 **AI Usage:** I wrote this text myself. I used ChatGPT only to translate my text into English and make the sentences simpler.
