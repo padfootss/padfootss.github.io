@@ -1,3 +1,8 @@
+---
+---
+
+@import "minima";
+
 body {
   background-color: #fff8fa !important;
   color: #4a3b40 !important;
@@ -6,21 +11,37 @@ body {
 
 .site-header {
   background-color: #ffffff !important;
-  border-top: 4px solid #d65a82 !important;
+  border-top: 5px solid #d65a82 !important;
   border-bottom: 1px solid #f5d0dc !important;
 }
 
 .site-title, .site-title:visited {
   color: #d65a82 !important;
-  font-weight: 700 !important;
+  font-weight: 600 !important;
 }
 
-h1, h2, h3, h4, .post-title, a {
+.site-nav .page-link {
+  color: #4a3b40 !important;
+}
+
+.site-nav .page-link:hover {
   color: #d65a82 !important;
 }
 
-a:hover {
+h1, h2, h3, h4, .post-title, .page-heading, .post-list-heading {
+  color: #d65a82 !important;
+}
+
+a {
+  color: #d65a82 !important;
+}
+
+a:visited {
   color: #b03a62 !important;
+}
+
+a:hover {
+  color: #8f284b !important;
 }
 
 .post-list > li {
@@ -32,11 +53,24 @@ a:hover {
   box-shadow: 0 4px 12px rgba(214, 90, 130, 0.08) !important;
 }
 
-.post-meta, .site-footer {
+.post-meta {
   color: #8c6d77 !important;
+}
+
+blockquote {
+  color: #8c6d77 !important;
+  border-left: 4px solid #d65a82 !important;
+  background-color: #fff0f5 !important;
+  padding: 10px 16px !important;
+  border-radius: 0 8px 8px 0 !important;
 }
 
 .site-footer {
   background-color: #ffffff !important;
   border-top: 1px solid #f5d0dc !important;
+  color: #8c6d77 !important;
+}
+
+.svg-icon {
+  fill: #d65a82 !important;
 }
